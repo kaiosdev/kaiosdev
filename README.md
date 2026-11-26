@@ -16,15 +16,32 @@
     </td>
     <td>
       <ul>
+        <li>Desenvolvimento <strong>Web</strong> (Node.js, Express e PostgreSQL)</li>
+        <li>Aplicativos <strong>Mobile</strong> (Flutter e React Native)</li>
         <li>Desenvolvimento de <strong>Jogos</strong> (Python)</li>
         <li>Pesquisa de Inovação PIBITI</li>
-        <li>Machine Learning com Weka (J48 e Naive Bayes)</li>
+        <li>Machine Learning (J48 e Naive Bayes)</li>
         <li>Quality Assurance (QA) e revisão de requisitos</li>
         <li>Manutenção de Hardware, Custom ROMs e Impressão 3D</li>
       </ul>
     </td>
   </tr>
 </table>
+
+---
+
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=200&pause=500&color=94e2d5&width=300&lines=Projetos+recentes" alt="Projetos recentes">
+</p>
+
+| Projeto | Sobre | Tecnologias |
+|---|---|---|
+| [**Athletix Web**](https://github.com/kaiosdev/Athletix-Sistema-de-Reserva-de-Quadra-Web) | Reserva de quadras esportivas, em equipe. API com login, perfis de acesso e bloqueio de choque de horário pronta; interface web em desenvolvimento. Teve uma [primeira versão desktop](https://github.com/kaiosdev/Sistemas-de-reserva-de-horario-de-quadras) em Python. | Node.js, Express, PostgreSQL, Git Flow, Kanban |
+| [**Slow Down**](https://github.com/kaiosdev/projeto-pratico-es) | Aplicativo gamificado de apoio ao cuidado contra o burnout, feito em equipe na disciplina de Engenharia de Software, da especificação ao MVP. | Flutter, Node.js, Express, MySQL, Firebase, Gamificação |
+| **Igarapé** | Prova de conceito de mensagens diretas e em grupo em tempo real, em equipe, na disciplina de Banco de Dados II. | Python, Socket.IO, MongoDB, Docker |
+| [**WhatsApp Status Saver**](https://github.com/kaiosdev/whatsapp-status-saver) | Aplicativo Android para ver e salvar na galeria os status já visualizados. | React Native, Expo |
+| [**Free My TV** (fork)](https://github.com/kaiosdev/free-my-tv) | No meu fork de uma tela inicial para TVs: qualidade do ar no cartão do clima, botão do Globoplay para TV TCL e as respectivas traduções. | Java, Android TV |
+| **Modelagem 3D** | Peças multicoloridas e paramétricas para impressão FDM, geradas a partir de imagens e scripts. | Python, 3MF, Bambu Studio |
 
 ---
 
@@ -55,15 +72,27 @@
           <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
           <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
           <img src="https://img.shields.io/badge/Markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
+          <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+          <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+          <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+          <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL">
         </div>
       </td>
       <td valign="top" width="50%">
         <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=1&color=c19eeb&repeat=false&random=true&width=435&lines=Frameworks,+AI+e+Dados" alt="Typing SVG" /></a>
         <div align="left">
           <img src="https://img.shields.io/badge/Pygame-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Pygame">
-          <img src="https://img.shields.io/badge/Weka-000000?style=for-the-badge&logo=weka&logoColor=white" alt="Weka">
           <img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Machine Learning">
           <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=google%20gemini&logoColor=white" alt="Gemini">
+          <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+          <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express">
+          <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+          <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
+          <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+          <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+          <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+          <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase">
+          <img src="https://img.shields.io/badge/Gamifica%C3%A7%C3%A3o-7B2CBF?style=for-the-badge&logo=gamejolt&logoColor=white" alt="Gamificação">
         </div>
       </td>
     </tr>
@@ -74,6 +103,8 @@
           <img src="https://img.shields.io/badge/IHC-F4D03F?style=for-the-badge&logo=usabilityhub&logoColor=black" alt="HCI">
           <img src="https://img.shields.io/badge/QA%20Testing-ff4081?style=for-the-badge&logo=target&logoColor=white" alt="QA">
           <img src="https://img.shields.io/badge/Requisitos-007bff?style=for-the-badge&logo=scrumalliance&logoColor=white" alt="Requisitos">
+          <img src="https://img.shields.io/badge/Git%20Flow-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git Flow">
+          <img src="https://img.shields.io/badge/Kanban-0052CC?style=for-the-badge&logo=trello&logoColor=white" alt="Kanban">
         </div>
       </td>
       <td valign="top" width="50%">
@@ -81,6 +112,8 @@
         <div align="left">
           <img src="https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code">
           <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+          <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+          <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
           <img src="https://img.shields.io/badge/Custom%20ROMs-44A833?style=for-the-badge&logo=android&logoColor=white" alt="Custom ROMs">
           <img src="https://img.shields.io/badge/Impressão%203D-FC6D26?style=for-the-badge&logo=creality&logoColor=white" alt="3D Printing">
         </div>
